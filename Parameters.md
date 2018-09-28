@@ -10,8 +10,8 @@ Calculate base alignment quality
 | 1 | Standard BAQ score |
 | 2 | Extended BAQ score |
 ### Methods that use this parameter
- - [Site Frequency Spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum)
- - [Thetas Estimation](https://github.com/mojaveazure/angsd-wrapper/wiki/Thetas)
+ - [Site Frequency Spectrum](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Site-Frequency-Spectrum)
+ - [Thetas Estimation](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Thetas)
 
 
 ## `BLOCKSIZE`
@@ -20,7 +20,7 @@ Set the size for each block
 ### Legal Values
 Any integer higher than the linkage disequilibrium
 ### Methods that use this parameter
- - [Abbababa](https://github.com/mojaveazure/angsd-wrapper/wiki/Abbababa)
+ - [Abbababa](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Abbababa)
 
 
 ## `CALL`
@@ -32,7 +32,7 @@ Perform genotype calling
 | 0 | Do **not** call genotypes |
 | 1 | Call genotypes |
 ### Methods that use this parameter
- - [Principle Component Analysis](https://github.com/mojaveazure/angsd-wrapper/wiki/Principle-Component-Analysis)
+ - [Principle Component Analysis](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Principle-Component-Analysis)
 
 <!--## `CHECK_BAM_HEADERS`
 ### Methods that use this parameter
@@ -46,7 +46,7 @@ Perform Abbababa analysis
 | -------------- | ------- |
 | 1 | Perform Abbababa |
 ### Methods that use this parameter
- - [Abbababa](https://github.com/mojaveazure/angsd-wrapper/wiki/Abbababa)
+ - [Abbababa](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Abbababa)
 
 
 ## `DO_COUNTS`
@@ -58,8 +58,8 @@ Count allele frequencies
 | 0 | Do **not** count allele frequencies |
 | 1 | Count allele frequencies
 ### Methods that use this parameter
- - [Abbababa](https://github.com/mojaveazure/angsd-wrapper/wiki/Abbababa)
- - [Ancestral Sequence](https://github.com/mojaveazure/angsd-wrapper/wiki/Ancestral-Sequence)
+ - [Abbababa](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Abbababa)
+ - [Ancestral Sequence](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Ancestral-Sequence)
 
 
 ## `DO_FASTA`
@@ -73,7 +73,7 @@ Extract FASTA sequence from BAM file
 | 2 | Use the most common base |
 | 3 | Use base with highest effective depth |
 ### Methods that use this parameter
- - [Ancestral Sequence](https://github.com/mojaveazure/angsd-wrapper/wiki/Ancestral-Sequence)
+ - [Ancestral Sequence](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Ancestral-Sequence)
 
 
 ## `DO_GENO`
@@ -91,8 +91,8 @@ Call genotypes from genotype likelihoods
 *__Note:__ These values can be summed to combine output types*
 ### Methods that use this parameter
  - Genotype
- - [Principle Component Analysis](https://github.com/mojaveazure/angsd-wrapper/wiki/Principle-Component-Analysis)
- - [Site Frequency Spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum)
+ - [Principle Component Analysis](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Principle-Component-Analysis)
+ - [Site Frequency Spectrum](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Site-Frequency-Spectrum)
 
 
 ## `DO_GLF`
@@ -106,8 +106,8 @@ Output genotype likelihood frequency file
 | 3 | Beagle binary file |
 | 4 | Flat text file with log 10 likelihoods |
 ### Methods that use this parameter
- - [Genotype Likelihoods](https://github.com/mojaveazure/angsd-wrapper/wiki/Genotype-Likelihoods)
- - [Inbreeding Coefficients](https://github.com/mojaveazure/angsd-wrapper/wiki/Inbreeding-Coefficients)
+ - [Genotype Likelihoods](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Genotype-Likelihoods)
+ - [Inbreeding Coefficients](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Inbreeding-Coefficients)
 
 
 ## `DO_MAF`
@@ -123,12 +123,12 @@ Calculate allele frequencies
 | 8 | AlleleCounts-based methods using known major and minor alleles |
 | NB | Suppress file dumping if frequency is negative |
 ### Methods that use this parameter
- - [Fst Estimations](https://github.com/mojaveazure/angsd-wrapper/wiki/FST)
- - [Genotype Likelihoods](https://github.com/mojaveazure/angsd-wrapper/wiki/Genotype-Likelihoods)
- - [Inbreeding Coefficients](https://github.com/mojaveazure/angsd-wrapper/wiki/Inbreeding-Coefficients)
- - [Principle Component Analysis](https://github.com/mojaveazure/angsd-wrapper/wiki/Principle-Component-Analysis)
- - [Site Frequency Spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum)
- - [Thetas Estimation](https://github.com/mojaveazure/angsd-wrapper/wiki/Thetas)
+ - [Fst Estimations](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/FST)
+ - [Genotype Likelihoods](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Genotype-Likelihoods)
+ - [Inbreeding Coefficients](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Inbreeding-Coefficients)
+ - [Principle Component Analysis](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Principle-Component-Analysis)
+ - [Site Frequency Spectrum](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Site-Frequency-Spectrum)
+ - [Thetas Estimation](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Thetas)
 
 
 ## `DO_MAJORMINOR`
@@ -142,11 +142,11 @@ Determine major and minor alleles
 | 4 | Use reference allele as major |
 | 5 | Use ancestral allele as major |
 ### Methods that use this parameter
- - [Genotype Likelihoods](https://github.com/mojaveazure/angsd-wrapper/wiki/Genotype-Likelihoods)
- - [Inbreeding Coefficients](https://github.com/mojaveazure/angsd-wrapper/wiki/Inbreeding-Coefficients)
- - [Principle Component Analysis](https://github.com/mojaveazure/angsd-wrapper/wiki/Principle-Component-Analysis)
- - [Site Frequency Spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum)
- - [Thetas Estimation](https://github.com/mojaveazure/angsd-wrapper/wiki/Thetas)
+ - [Genotype Likelihoods](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Genotype-Likelihoods)
+ - [Inbreeding Coefficients](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Inbreeding-Coefficients)
+ - [Principle Component Analysis](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Principle-Component-Analysis)
+ - [Site Frequency Spectrum](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Site-Frequency-Spectrum)
+ - [Thetas Estimation](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Thetas)
 
 
 ## `DO_POST`
@@ -159,10 +159,10 @@ Calculate the posterior probability
 | 1 | Use the per-site frequency as a prior |
 | 2 | Use a uniform prior |
 ### Methods that use this parameter
- - [Fst Estimations](https://github.com/mojaveazure/angsd-wrapper/wiki/FST)
- - [Genotype Likelihoods](https://github.com/mojaveazure/angsd-wrapper/wiki/Genotype-Likelihoods)
- - [Principle Component Analysis](https://github.com/mojaveazure/angsd-wrapper/wiki/Principle-Component-Analysis)
- - [Site Frequency Spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum)
+ - [Fst Estimations](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/FST)
+ - [Genotype Likelihoods](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Genotype-Likelihoods)
+ - [Principle Component Analysis](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Principle-Component-Analysis)
+ - [Site Frequency Spectrum](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Site-Frequency-Spectrum)
 
 
 ## `DO_SAF`
@@ -176,9 +176,9 @@ Generate site allele frequencies
 | 3 | Use site frequency spectrum as prior distribution |
 | 4 | Use genotype probabilities as prior information |
 ### Methods that use this parameter
- - [Fst Estimations](https://github.com/mojaveazure/angsd-wrapper/wiki/FST)
- - [Site Frequency Spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum)
- - [Thetas Estimation](https://github.com/mojaveazure/angsd-wrapper/wiki/Thetas)
+ - [Fst Estimations](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/FST)
+ - [Site Frequency Spectrum](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Site-Frequency-Spectrum)
+ - [Thetas Estimation](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Thetas)
 
 
 ## `GT_LIKELIHOOD`
@@ -192,11 +192,11 @@ Calculate genotype likelihoods
 | 3 | Use SOAPsnp model |
 | 4 | Use SYK model |
 ### Methods that use this parameter
- - [Genotype Likelihoods](https://github.com/mojaveazure/angsd-wrapper/wiki/Genotype-Likelihoods)
- - [Inbreeding Coefficients](https://github.com/mojaveazure/angsd-wrapper/wiki/Inbreeding-Coefficients)
- - [Principle Component Analysis](https://github.com/mojaveazure/angsd-wrapper/wiki/Principle-Component-Analysis)
- - [Site Frequency Spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum)
- - [Thetas Estimation](https://github.com/mojaveazure/angsd-wrapper/wiki/Thetas)
+ - [Genotype Likelihoods](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Genotype-Likelihoods)
+ - [Inbreeding Coefficients](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Inbreeding-Coefficients)
+ - [Principle Component Analysis](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Principle-Component-Analysis)
+ - [Site Frequency Spectrum](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Site-Frequency-Spectrum)
+ - [Thetas Estimation](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Thetas)
 
 
 ## `GLOBAL`
@@ -208,7 +208,7 @@ Calculate global Fst values
 | `true` | Calculate global Fst values |
 | `false` | Do **not** calculate global Fst values |
 ### Methods that use this parameter
- - [Fst Estimations](https://github.com/mojaveazure/angsd-wrapper/wiki/FST)
+ - [Fst Estimations](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/FST)
 
 
 ## `K`
@@ -217,7 +217,7 @@ Set the number of assumed populations to estimate Admixture under
 ### Legal Values
 Any integer greater than or equal to 2
 ### Methods that use this parameter
- - [Admixture Analysis](https://github.com/mojaveazure/angsd-wrapper/wiki/Admixture-Analysis)
+ - [Admixture Analysis](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Admixture-Analysis)
 
 
 ## `MIN_BASEQUAL`
@@ -226,11 +226,11 @@ Set the minimum base quality
 ### Legal Values
 Any positive integer
 ### Methods that use this parameter
- - [Abbababa](https://github.com/mojaveazure/angsd-wrapper/wiki/Abbababa)
- - [Genotype Likelihoods](https://github.com/mojaveazure/angsd-wrapper/wiki/Genotype-Likelihoods)
- - [Inbreeding Coefficients](https://github.com/mojaveazure/angsd-wrapper/wiki/Inbreeding-Coefficients)
- - [Site Frequency Spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum)
- - [Thetas Estimation](https://github.com/mojaveazure/angsd-wrapper/wiki/Thetas)
+ - [Abbababa](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Abbababa)
+ - [Genotype Likelihoods](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Genotype-Likelihoods)
+ - [Inbreeding Coefficients](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Inbreeding-Coefficients)
+ - [Site Frequency Spectrum](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Site-Frequency-Spectrum)
+ - [Thetas Estimation](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Thetas)
 
 
 ## `MIN_EPSILON`
@@ -239,7 +239,7 @@ Set the minimum root-mean-square deviation between to assume convergence
 ### Legal Values
 Any positive floating point value
 ### Methods that use this parameter
- - [Inbreeding Coefficients](https://github.com/mojaveazure/angsd-wrapper/wiki/Inbreeding-Coefficients)
+ - [Inbreeding Coefficients](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Inbreeding-Coefficients)
 
 
 ## `MIN_IND`
@@ -248,13 +248,13 @@ Set the minimum number of individuals required
 ### Legal Values
 Any positive integer
 ### Methods that use this parameter
- - [Abbababa](https://github.com/mojaveazure/angsd-wrapper/wiki/Abbababa)
- - [Fst Estimations](https://github.com/mojaveazure/angsd-wrapper/wiki/FST)\*
- - [Genotype Likelihoods](https://github.com/mojaveazure/angsd-wrapper/wiki/Genotype-Likelihoods)
- - [Site Frequency Spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum)
- - [Thetas Estimation](https://github.com/mojaveazure/angsd-wrapper/wiki/Thetas)
+ - [Abbababa](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Abbababa)
+ - [Fst Estimations](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/FST)\*
+ - [Genotype Likelihoods](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Genotype-Likelihoods)
+ - [Site Frequency Spectrum](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Site-Frequency-Spectrum)
+ - [Thetas Estimation](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Thetas)
 
-*__Note:__ [Fst Estimations](https://github.com/mojaveazure/angsd-wrapper/wiki/FST) have two `MIN_IND` fields, one for each population*
+*__Note:__ [Fst Estimations](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/FST) have two `MIN_IND` fields, one for each population*
 
 
 ## `MIN_MAF`
@@ -263,7 +263,7 @@ Set the minimum minor allele frequency
 ### Legal Values
 Any positive floating point value
 ### Methods that use this parameter
- - [Admixture Analysis](https://github.com/mojaveazure/angsd-wrapper/wiki/Admixture-Analysis)
+ - [Admixture Analysis](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Admixture-Analysis)
 
 
 ## `MIN_MAPQ`
@@ -272,11 +272,11 @@ Set the minimum mapping quality for a base to be used
 ### Legal Values
 Any positive integer
 ### Methods that use this parameter
- - [Abbababa](https://github.com/mojaveazure/angsd-wrapper/wiki/Abbababa)
- - [Genotype Likelihoods](https://github.com/mojaveazure/angsd-wrapper/wiki/Genotype-Likelihoods)
- - [Inbreeding Coefficients](https://github.com/mojaveazure/angsd-wrapper/wiki/Inbreeding-Coefficients)
- - [Site Frequency Spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum)
- - [Thetas Estimation](https://github.com/mojaveazure/angsd-wrapper/wiki/Thetas)
+ - [Abbababa](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Abbababa)
+ - [Genotype Likelihoods](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Genotype-Likelihoods)
+ - [Inbreeding Coefficients](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Inbreeding-Coefficients)
+ - [Site Frequency Spectrum](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Site-Frequency-Spectrum)
+ - [Thetas Estimation](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Thetas)
 
 
 ## `N_CORES`
@@ -285,13 +285,13 @@ Set the number of threads and cores to be used by ANGSD-wrapper
 ### Legal Values
 Any positive integer less than or equal to the number of CPU cores on your system
 ### Methods that use this parameter
- - [Abbababa](https://github.com/mojaveazure/angsd-wrapper/wiki/Abbababa)
- - [Admixture Analysis](https://github.com/mojaveazure/angsd-wrapper/wiki/Admixture-Analysis)
- - [Genotype Likelihoods](https://github.com/mojaveazure/angsd-wrapper/wiki/Genotype-Likelihoods)
- - [Inbreeding Coefficients](https://github.com/mojaveazure/angsd-wrapper/wiki/Inbreeding-Coefficients)
- - [Principle Component Analysis](https://github.com/mojaveazure/angsd-wrapper/wiki/Principle-Component-Analysis)
- - [Site Frequency Spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum)
- - [Thetas Estimation](https://github.com/mojaveazure/angsd-wrapper/wiki/Thetas)
+ - [Abbababa](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Abbababa)
+ - [Admixture Analysis](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Admixture-Analysis)
+ - [Genotype Likelihoods](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Genotype-Likelihoods)
+ - [Inbreeding Coefficients](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Inbreeding-Coefficients)
+ - [Principle Component Analysis](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Principle-Component-Analysis)
+ - [Site Frequency Spectrum](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Site-Frequency-Spectrum)
+ - [Thetas Estimation](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Thetas)
 
 
 ## `N_SITES`
@@ -300,7 +300,7 @@ Set the maximum number of sites to use for Principal Component Analysis
 ### Values
 Any positive integer
 ### Methods that use this parameter
- - [Principle Component Analysis](https://github.com/mojaveazure/angsd-wrapper/wiki/Principle-Component-Analysis)
+ - [Principle Component Analysis](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Principle-Component-Analysis)
 
 
 ## `NORM`
@@ -312,7 +312,7 @@ Normalize by allele frequency
 | 0 | Do **not** normalize by allele frequency |
 | 1 | Normalize by allele frequency |
 ### Methods that use this parameter
- - [Principle Component Analysis](https://github.com/mojaveazure/angsd-wrapper/wiki/Principle-Component-Analysis)
+ - [Principle Component Analysis](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Principle-Component-Analysis)
 
 
 ## `OVERRIDE`
@@ -324,10 +324,10 @@ Overwrite any previously generated results
 | `true` | Overwrite previous results |
 | `false` | Do **not** overwrite previous results |
 ### Methods that use this parameter
- - [Fst Estimations](https://github.com/mojaveazure/angsd-wrapper/wiki/FST)
- - [Inbreeding Coefficients](https://github.com/mojaveazure/angsd-wrapper/wiki/Inbreeding-Coefficients)
- - [Site Frequency Spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum)
- - [Thetas Estimation](https://github.com/mojaveazure/angsd-wrapper/wiki/Thetas)
+ - [Fst Estimations](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/FST)
+ - [Inbreeding Coefficients](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Inbreeding-Coefficients)
+ - [Site Frequency Spectrum](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Site-Frequency-Spectrum)
+ - [Thetas Estimation](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Thetas)
 
 
 ## `POST_CUTOFF`
@@ -336,7 +336,7 @@ Set the minimum posterior value for calling genotypes
 ### Legal Values
 Any positive floating point value
 ### Methods that use this parameter
- - [Genotype Likelihoods](https://github.com/mojaveazure/angsd-wrapper/wiki/Genotype-Likelihoods)
+ - [Genotype Likelihoods](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Genotype-Likelihoods)
 
 
 ## `REMOVE_TRANS`
@@ -348,7 +348,7 @@ Remove transitions from sample
 | 0 | Use all reads |
 | 1 | Remove transitions |
 ### Methods that use this parameter
- - [Abbababa](https://github.com/mojaveazure/angsd-wrapper/wiki/Abbababa)
+ - [Abbababa](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Abbababa)
 
 
 ## `SEED`
@@ -357,7 +357,7 @@ Set a seed value for creating approximate inbreeding coefficients
 ### Legal Values
 Any positive integer or `$RANDOM`
 ### Methods that use this parameter
- - [Inbreeding Coefficients](https://github.com/mojaveazure/angsd-wrapper/wiki/Inbreeding-Coefficients)
+ - [Inbreeding Coefficients](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Inbreeding-Coefficients)
 
 
 ## `SLIDING_WINDOW`
@@ -369,7 +369,7 @@ Perform sliding window Thetas calculations
 | `true` | Use a sliding window |
 | `false` | Do **not** use a sliding window |
 ### Methods that use this parameter
- - [Thetas Estimation](https://github.com/mojaveazure/angsd-wrapper/wiki/Thetas)
+ - [Thetas Estimation](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Thetas)
 
 
 ## `SNP_PVAL`
@@ -378,8 +378,8 @@ Set the maximum *p*-value for polymorphic sites
 ### Legal Values
 Any positive floating point value
 ### Methods that use this parameter
- - [Genotype Likelihoods](https://github.com/mojaveazure/angsd-wrapper/wiki/Genotype-Likelihoods)
- - [Inbreeding Coefficients](https://github.com/mojaveazure/angsd-wrapper/wiki/Inbreeding-Coefficients)
+ - [Genotype Likelihoods](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Genotype-Likelihoods)
+ - [Inbreeding Coefficients](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Inbreeding-Coefficients)
 
 
 ## `STEP`
@@ -388,8 +388,8 @@ Set the step size for sliding window analysis
 ### Legal Values
 Any positive integer
 ### Methods that use this parameter
- - [Fst Estimations](https://github.com/mojaveazure/angsd-wrapper/wiki/FST)
- - [Thetas Estimation](https://github.com/mojaveazure/angsd-wrapper/wiki/Thetas)
+ - [Fst Estimations](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/FST)
+ - [Thetas Estimation](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Thetas)
 
 
 ## `UNIQUE_ONLY`
@@ -401,10 +401,10 @@ Use only uniquely-mapped reads
 | 0 | Do **not** restrict to uniquely-mapped reads |
 | 1 | Restrict analysis to uniquely-mapped reads |
 ### Methods that use this parameter
- - [Abbababa](https://github.com/mojaveazure/angsd-wrapper/wiki/Abbababa)
- - [Genotype Likelihoods](https://github.com/mojaveazure/angsd-wrapper/wiki/Genotype-Likelihoods)
- - [Site Frequency Spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum)
- - [Thetas Estimation](https://github.com/mojaveazure/angsd-wrapper/wiki/Thetas)
+ - [Abbababa](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Abbababa)
+ - [Genotype Likelihoods](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Genotype-Likelihoods)
+ - [Site Frequency Spectrum](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Site-Frequency-Spectrum)
+ - [Thetas Estimation](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Thetas)
 
 
 ## `WIN`
@@ -413,5 +413,5 @@ Set the sliding window size
 ### Legal Values
 Any positive integer
 ### Methods that use this parameter
- - [Fst Estimations](https://github.com/mojaveazure/angsd-wrapper/wiki/FST)
- - [Thetas Estimation](https://github.com/mojaveazure/angsd-wrapper/wiki/Thetas)
+ - [Fst Estimations](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/FST)
+ - [Thetas Estimation](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Thetas)

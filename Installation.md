@@ -22,12 +22,12 @@ brew install gsl
 
 ### Downloading and Installing ANGSD-wrapper
 
-First, we need to clone the ANGSD-wrapper repository. You need to have `git` installed to do this. Alternatively, you can download a zip file from the [releases page](https://github.com/mojaveazure/angsd-wrapper/releases) or use the download zip button on the home page of the repository.
+First, we need to clone the ANGSD-wrapper repository. You need to have `git` installed to do this. Alternatively, you can download a zip file from the [releases page](https://github.com/ANGSD-wrapper/angsd-wrapper/releases) or use the download zip button on the home page of the repository.
 
 We'll use `Git` to download ANGSD-wrapper. To do this, type the following commands:
 
 ```shell
-git clone https://github.com/mojaveazure/angsd-wrapper.git
+git clone https://github.com/ANGSD-wrapper/angsd-wrapper.git
 cd angsd-wrapper
 ```
 
@@ -40,4 +40,4 @@ source ~/.bash_profile
 
 This will download and install ANGSD, ngsAdmix, ngsTools, and ngsF. All of these programs are downloaded to the `dependencies` directory.
 
-If you would like to run through a tutorial with an example dataset, please go to the [Tutorial](https://github.com/mojaveazure/angsd-wrapper/wiki/Tutorial) page.
+If you would like to run through a tutorial with an example dataset, please go to the [Tutorial](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Tutorial) page.

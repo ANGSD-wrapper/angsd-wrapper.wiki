@@ -1,4 +1,4 @@
-Welcome! This is a short guide to population genetics analysis using ANGSD-wrapper. For additional information on how each wrapper is run, please refer to the [Methods](https://github.com/mojaveazure/angsd-wrapper/wiki/Methods) sidebar. We will be using a test data set containing sequences from *Zea mays* subsp. *parviglumis*, *Zea mays* subsp. *mays*, *Zea mays* subsp. *mexicana*, and *Tripsacum dactylodies*. For help with installing ANGSD-wrapper, please see the [installation](https://github.com/mojaveazure/angsd-wrapper/wiki/Installation) page. Note that we assume the user is using bash for this tutorial. Using zsh is possible, but you have to modify the path to point to the ANGSD-wrapper executable in your zsh configuration.
+Welcome! This is a short guide to population genetics analysis using ANGSD-wrapper. For additional information on how each wrapper is run, please refer to the [Methods](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Methods) sidebar. We will be using a test data set containing sequences from *Zea mays* subsp. *parviglumis*, *Zea mays* subsp. *mays*, *Zea mays* subsp. *mexicana*, and *Tripsacum dactylodies*. For help with installing ANGSD-wrapper, please see the [installation](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Installation) page. Note that we assume the user is using bash for this tutorial. Using zsh is possible, but you have to modify the path to point to the ANGSD-wrapper executable in your zsh configuration.
 
 ## Setup Test Data
 
@@ -28,7 +28,7 @@ In the `Example_Data` directory, there are five directories: three for the three
 >```shell
 >samtools view -H <name of BAM file> | head -1
 >```
->The `@HD` header line should be the first line that pops up; if you don't see it, this [Gist](https://gist.github.com/mojaveazure/d194c4705642eecf8437) will add one for you.
+>The `@HD` header line should be the first line that pops up; if you don't see it, this [Gist](https://gist.github.com/ANGSD-wrapper/d194c4705642eecf8437) will add one for you.
 
 
 ANGSD-wrapper has many different routines, or wrappers, that it can perform on a given dataset; we will be working with the Site Frequency Spectrum (SFS), Thetas Estimator, Admixture Analysis, and Principal Component Analysis (PCA) routines for this tutorial. To see all available wrappers, run `angsd-wrapper` without any arguments.
@@ -118,7 +118,7 @@ PROJECT=Maize
 SCRATCH=${HOME}/scratch
 ```
 
-Finally, we need to specify a regions file for ANGSD-wrapper. While we can run ANGSD-wrapper without a regions file, it becomes very computationally expensive and takes much longer. If you would like to generate a regions file, taking a random sample of all possible regions, this [Gist](https://gist.github.com/mojaveazure/d115bb25eeff3b2df9f9) will create a valid regions file for you.
+Finally, we need to specify a regions file for ANGSD-wrapper. While we can run ANGSD-wrapper without a regions file, it becomes very computationally expensive and takes much longer. If you would like to generate a regions file, taking a random sample of all possible regions, this [Gist](https://gist.github.com/ANGSD-wrapper/d115bb25eeff3b2df9f9) will create a valid regions file for you.
 
 We have a regions file in our `Example_Data` directory called `Maize_Regions.txt`, let's tell ANGSD-wrapper where this is on line 32 of `Common_Config`
 
@@ -253,7 +253,7 @@ First we need to get genotype likelihoods from the `Genotypes` command. Open the
 ```shell
 COMMON=${HOME}/software/angsd-wrapper/Example_Data/Maize/Configuration_Files/Common_Config
 ```
-Then run the `Genotypes` command to get out the genotype likelihoods (in beagle format). 
+Then run the `Genotypes` command to get out the genotype likelihoods (in beagle format).
 
 ```shell
 angsd-wrapper Genotypes ./Genotype_Config
@@ -365,10 +365,10 @@ The files we need for graphing are:
 
 ### Starting Shiny
 
-Use `git clone` to clone ANGSD-wrapper in a terminal window on your local machine. 
+Use `git clone` to clone ANGSD-wrapper in a terminal window on your local machine.
 
 ```
-git clone https://github.com/mojaveazure/angsd-wrapper.git
+git clone https://github.com/ANGSD-wrapper/angsd-wrapper.git
 cd angsd-wrapper
 ```
 

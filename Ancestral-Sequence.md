@@ -15,7 +15,7 @@ where `Ancestral_Sequence_Config` is the full path to the configuration file for
 All inputs should be specified in `Ancestral_Sequence_Config`.
 
 ## Common Variables
-This method does **not** make use of [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki/Common-Config).
+This method does **not** make use of [`Common_Config`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Common-Config).
 
 ## Method-Specific Variable
 This variable is specific to this method:
@@ -30,8 +30,8 @@ The parameters for this method can be tweaked as necessary, they have been set f
 
 | Parameter | Function |
 | --------- | -------- |
-| [`DO_FASTA`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_fasta) | Convert BAM format to fasta format |
-| [`DO_COUNTS`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_counts) | Calculate various counts statistics |
+| [`DO_FASTA`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_fasta) | Convert BAM format to fasta format |
+| [`DO_COUNTS`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_counts) | Calculate various counts statistics |
 
 ## Output files
 > *To be fixed*

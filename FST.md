@@ -38,7 +38,7 @@ where `2DSFS_Fst_Config` is the full path to the configuration file for the *F*<
 All inputs should be specified in `FST_Config` or `2DSFS_Fst_Config`.
 
 ## Common Variables
-This method uses [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki/Common-Config). Variables and their functions are listed below:
+This method uses [`Common_Config`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Common-Config). Variables and their functions are listed below:
 
 | Variable | Function |
 | -------- | -------- |
@@ -66,20 +66,20 @@ The parameters for this method can be tweaked as necessary, they have been set f
 
 | Parameter | Function |
 | --------- | -------- |
-| [`DO_SAF`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_saf) | Creates a site frequency spectrum |
-| [`UNIQUE_ONLY`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#unique_only) | Use uniquely mapped reads only |
-| [`MIN_BASEQUAL`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_basequal) | Minimum base quality score |
-| [`BAQ`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#baq) | Adjust Q scores around indels |
-| [`MIN_IND1`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_ind) | Minimum number of individuals in `GROUP_1` needed to use this site |
-| [`MIN_IND2`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_ind) | Minimum number of individuals in `GROUP_2` needed to use this site |
-| [`GT_LIKELIHOOD`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#gt_likelihood) | Estimates genotype likelihoods |
-| [`MIN_MAPQ`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_mapq) | Minimum base mapping quality |
-| [`N_CORES`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#n_cores) | Number of cores to use, please do not set above the limits of your system |
-| [`DO_MAJORMINOR`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_majorminor) | Estimate major/minor alleles |
-| [`DO_MAF`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_maf) | Calculate per-site frequencies |
-| [`DO_POST`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_post) | Calculate the posterior probability using per-site frequencies |
-| [`BLOCKSIZE`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#blocksize) | Number of sites in each chunk |
-| [`OVERRIDE`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#override) | If `true`, will recalculate files that already exist |
+| [`DO_SAF`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_saf) | Creates a site frequency spectrum |
+| [`UNIQUE_ONLY`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#unique_only) | Use uniquely mapped reads only |
+| [`MIN_BASEQUAL`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#min_basequal) | Minimum base quality score |
+| [`BAQ`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#baq) | Adjust Q scores around indels |
+| [`MIN_IND1`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#min_ind) | Minimum number of individuals in `GROUP_1` needed to use this site |
+| [`MIN_IND2`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#min_ind) | Minimum number of individuals in `GROUP_2` needed to use this site |
+| [`GT_LIKELIHOOD`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#gt_likelihood) | Estimates genotype likelihoods |
+| [`MIN_MAPQ`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#min_mapq) | Minimum base mapping quality |
+| [`N_CORES`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#n_cores) | Number of cores to use, please do not set above the limits of your system |
+| [`DO_MAJORMINOR`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_majorminor) | Estimate major/minor alleles |
+| [`DO_MAF`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_maf) | Calculate per-site frequencies |
+| [`DO_POST`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_post) | Calculate the posterior probability using per-site frequencies |
+| [`BLOCKSIZE`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#blocksize) | Number of sites in each chunk |
+| [`OVERRIDE`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#override) | If `true`, will recalculate files that already exist |
 | `RELATIVE` ] | Set if input are absolute counts or relative frequencies, *used with ngsPopGen only* |
 | `MAX_LIKE` ] | Method for computing maximum likelihood estimate, *used with ngsPopGen only* |
 
@@ -108,11 +108,11 @@ The .fst outfile will contain results in a tab-delimited file with columns "A, A
 
 ## Visualization
 
-ANGSD *F*<sub>ST</sub> does not have visualization. 
+ANGSD *F*<sub>ST</sub> does not have visualization.
 
 ***
 
-# ngsFST 
+# ngsFST
 
 This method estimates *F*<sub>ST</sub> with [ngsPopGen](https://github.com/mfumagalli/ngsPopGen). This method includes a Shiny graphing interface. To use this method, please run the following command:
 

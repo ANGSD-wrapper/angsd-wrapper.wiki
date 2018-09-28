@@ -1,11 +1,11 @@
 
 **Question: How do I cite ANGSD-wrapper?**
 
-Answer: Cite the recently published [ANGSD-wrapper paper]((http://onlinelibrary.wiley.com/wol1/doi/10.1111/1755-0998.12578/abstract). If you can't access the full paper, a preprint version is [here](https://peerj.com/preprints/1472/).  Depending on the methods used in ANGSD-wrapper, you should also cite the [ANGSD paper](http://www.biomedcentral.com/1471-2105/15/356) and the papers detailing methods. See our [References](https://github.com/mojaveazure/angsd-wrapper/wiki/References) for details.
+Answer: Cite the recently published [ANGSD-wrapper paper]((http://onlinelibrary.wiley.com/wol1/doi/10.1111/1755-0998.12578/abstract). If you can't access the full paper, a preprint version is [here](https://peerj.com/preprints/1472/).  Depending on the methods used in ANGSD-wrapper, you should also cite the [ANGSD paper](http://www.biomedcentral.com/1471-2105/15/356) and the papers detailing methods. See our [References](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/References) for details.
 
 **Question: Is there an example dataset I can use with ANGSD-wrapper?**
 
-Answer: A small dataset consisting of BAM files for 11 maize and 11 teosinte inbred lines is available on [figshare](https://figshare.com/articles/Example_Data_tar_bz2/2063442). A sample of *Tripsacum dactyloides* that can be used as an outgroup is also provided. We highly recommend going through the [tutorial](https://github.com/mojaveazure/angsd-wrapper/wiki/Tutorial), which walks you through analyzing this data.
+Answer: A small dataset consisting of BAM files for 11 maize and 11 teosinte inbred lines is available on [figshare](https://figshare.com/articles/Example_Data_tar_bz2/2063442). A sample of *Tripsacum dactyloides* that can be used as an outgroup is also provided. We highly recommend going through the [tutorial](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Tutorial), which walks you through analyzing this data.
 
 **Question: Will ANGSD-wrapper be updated on a regular basis?**
 
@@ -17,11 +17,11 @@ Answer: No, you should use the version of ANGSD included with ANGSD-wrapper.
 
 **Question: When I try to compile ANGSD, the following error is reported: `/usr/bin/ld cannot find -lz`**
 
-Answer: Generally this error appears when your system doesn't have the required version of zlib. If you are working on a computing cluster, contact your system administrator. 
+Answer: Generally this error appears when your system doesn't have the required version of zlib. If you are working on a computing cluster, contact your system administrator.
 
 **Question: What kind of runtimes can I expect with ANGSD-wrapper?**
 
-Answer: Run time will depend on several factors including (but not limited to): RAM, CPU, sample size, read depth, genome size. In general, genome scale analyses will take substantial computing power and time (on the order of days) and are generally best performed on computer clusters. This is especially true of higher coverage data, which will take even longer. Because the example dataset is a subset of a larger sample, it should run on the order of a few hours. 
+Answer: Run time will depend on several factors including (but not limited to): RAM, CPU, sample size, read depth, genome size. In general, genome scale analyses will take substantial computing power and time (on the order of days) and are generally best performed on computer clusters. This is especially true of higher coverage data, which will take even longer. Because the example dataset is a subset of a larger sample, it should run on the order of a few hours.
 
 **Question: How do I call SNPs using ANGSD and ANGSD-wrapper?**
 
@@ -29,7 +29,7 @@ Answer: ANGSD was designed to perform most population genetic analyses without t
 
 **Question: Where can I find the step-by-step process for running ANGSD-wrapper?**
 
-Answer: This set of [tutorials](https://github.com/mojaveazure/angsd-wrapper/wiki/Tutorial) will demonstrate the most common analyses conducted with ANGSD and ANGSD-wrapper[.](http://i.imgur.com/8Fwynz0.jpg)
+Answer: This set of [tutorials](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Tutorial) will demonstrate the most common analyses conducted with ANGSD and ANGSD-wrapper[.](http://i.imgur.com/8Fwynz0.jpg)
 
 **Question: Do I need an outgroup sequence to use ANGSD and ANGSD-wrapper?**
 
@@ -68,8 +68,8 @@ Answer: It could be that your FASTA index (.fai) is in a different order than yo
 
 **Question: What value should I use for `MIN_MAPQ`?**
 
-Answer: Our testing in maize suggests that 30 provides a good value for minimizing false positives, but you may lower the value to 20 depending on the organism you are working with. 
+Answer: Our testing in maize suggests that 30 provides a good value for minimizing false positives, but you may lower the value to 20 depending on the organism you are working with.
 
 **Question: I have issues running `angsd-wrapper shiny graphing`**
 
-Answer: Please check this [issue](https://github.com/mojaveazure/angsd-wrapper/issues/47) where there was an issue with Jupyter notebooks and the Conda-R-essentials program.
+Answer: Please check this [issue](https://github.com/ANGSD-wrapper/angsd-wrapper/issues/47) where there was an issue with Jupyter notebooks and the Conda-R-essentials program.

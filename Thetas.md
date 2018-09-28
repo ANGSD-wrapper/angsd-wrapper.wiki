@@ -2,7 +2,7 @@ This method estimates Thetas values and other neutrality statistics. Please see 
 
 ___
 > ## Note:
-> This method requires output from the [site frequency spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum) to run
+> This method requires output from the [site frequency spectrum](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Site-Frequency-Spectrum) to run
 
 > Please calculate a site frequency spectrum before estimating Thetas
 
@@ -23,7 +23,7 @@ where `Thetas_Config` is the full path to the configuration file for the site fr
 All inputs should be specified in `Thetas_Config`.
 
 ## Common Variables
-This method does make use of [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki/Common-Config), those that are used are listed below:
+This method does make use of [`Common_Config`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Common-Config), those that are used are listed below:
 
 | Variable | Function |
 | -------- | -------- |
@@ -39,27 +39,27 @@ This variable is specific to this method:
 
 | Variable | Function |
 | -------- | -------- |
-| `PEST` | The [site frequency spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum) file, this should be the `DerivedSFS` file |
+| `PEST` | The [site frequency spectrum](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Site-Frequency-Spectrum) file, this should be the `DerivedSFS` file |
 
 ## Method Parameters
 The parameters for this method can be tweaked as necessary, they have been set for optimal generalized function:
 
 | Parameter | Function |
 | --------- | -------- |
-| [`DO_SAF`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_saf) | Creates a site frequency spectrum |
-| [`UNIQUE_ONLY`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#unique_only) | Use uniquely mapped reads only |
-| [`MIN_BASEQUAL`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_basequal) | Minimum base quality score |
-| [`BAQ`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#baq) | Adjust Q scores around indels |
-| [`MIN_IND1`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_ind) | Minimum number of individuals needed to use this site |
-| [`GT_LIKELIHOOD`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#gt_likelihood) | Estimates genotype likelihoods |
-| [`MIN_MAPQ`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_mapq) | Minimum base mapping quality |
-| [`N_CORES`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#n_cores) | Number of cores to use, please do not set above the limits of your system |
-| [`DO_MAJORMINOR`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_majorminor) | Estimate major/minor alleles |
-| [`DO_MAF`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#do_maf) | Calculate per-site frequencies |
-| [`OVERRIDE`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#override) | If `true`, will recalculate files that already exist |
-| [`SLIDING_WINDOW`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#sliding_window) | Enable sliding window analysis |
-| [`WIN`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#win) | Window size for sliding window analysis |
-| [`STEP`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#step) | Step size for sliding window analysis |
+| [`DO_SAF`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_saf) | Creates a site frequency spectrum |
+| [`UNIQUE_ONLY`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#unique_only) | Use uniquely mapped reads only |
+| [`MIN_BASEQUAL`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#min_basequal) | Minimum base quality score |
+| [`BAQ`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#baq) | Adjust Q scores around indels |
+| [`MIN_IND1`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#min_ind) | Minimum number of individuals needed to use this site |
+| [`GT_LIKELIHOOD`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#gt_likelihood) | Estimates genotype likelihoods |
+| [`MIN_MAPQ`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#min_mapq) | Minimum base mapping quality |
+| [`N_CORES`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#n_cores) | Number of cores to use, please do not set above the limits of your system |
+| [`DO_MAJORMINOR`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_majorminor) | Estimate major/minor alleles |
+| [`DO_MAF`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_maf) | Calculate per-site frequencies |
+| [`OVERRIDE`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#override) | If `true`, will recalculate files that already exist |
+| [`SLIDING_WINDOW`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#sliding_window) | Enable sliding window analysis |
+| [`WIN`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#win) | Window size for sliding window analysis |
+| [`STEP`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#step) | Step size for sliding window analysis |
 
 ## Output files
 

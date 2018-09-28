@@ -2,7 +2,7 @@ This method performs an admixture analysis using [ngsAdmix](http://www.popgen.dk
 
 ___
 > ## Note:
-> This method requires output from [site frequency spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum) to run
+> This method requires output from [site frequency spectrum](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Site-Frequency-Spectrum) to run
 
 > Please calculate a site frequency spectrum before performing admixture analysis
 
@@ -23,7 +23,7 @@ where `Admixture_Config` is the full path to the configuration file for the 2D s
 All inputs should be specified in `Admixture_Config.`
 
 ## Common Variables
-This method does make use of [`Common_Config`](https://github.com/mojaveazure/angsd-wrapper/wiki/Common-Config), those that are used are listed below:
+This method does make use of [`Common_Config`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Common-Config), those that are used are listed below:
 
 | Variable | Function |
 | -------- | -------- |
@@ -35,16 +35,16 @@ This variable is specific to this method:
 
 | Variable | Function |
 | -------- | -------- |
-| `LIKELIHOOD` | The likelihood file calculated from the [site frequency spectrum](https://github.com/mojaveazure/angsd-wrapper/wiki/Site-Frequency-Spectrum), this should be the `<PROJECT>_SFSOut.beagle.gz` file |
+| `LIKELIHOOD` | The likelihood file calculated from the [site frequency spectrum](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Site-Frequency-Spectrum), this should be the `<PROJECT>_SFSOut.beagle.gz` file |
 
 ## Method Parameters
 The parameters for this method can be tweaked as necessary, they have been set for optimal generalized function:
 
 | Parameter | Function |
 | --------- | -------- |
-| [`K`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#k) | Maximum number of ancestral populations to be inferred |
-| [`N_CORES`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#n_cores) | Number of cores to use, please do not set above the limits of your system |
-| [`MIN_MAF`](https://github.com/mojaveazure/angsd-wrapper/wiki/Parameters#min_maf) | Minimum minor allele frequency filter |
+| [`K`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#k) | Maximum number of ancestral populations to be inferred |
+| [`N_CORES`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#n_cores) | Number of cores to use, please do not set above the limits of your system |
+| [`MIN_MAF`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#min_maf) | Minimum minor allele frequency filter |
 
 ## Output files
 > *To be fixed*
