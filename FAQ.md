@@ -72,4 +72,4 @@ Answer: Our testing in maize suggests that 30 provides a good value for minimizi
 
 **Question: I have issues running `angsd-wrapper shiny graphing`**
 
-Answer: Please check this [issue](https://github.com/ANGSD-wrapper/angsd-wrapper/issues/47) where there was an issue with Jupyter notebooks and the Conda-R-essentials program.
+Answer: Please check this [issue](https://github.com/mojaveazure/angsd-wrapper/issues/47) where there was an issue with Jupyter notebooks and the Conda-R-essentials program.
