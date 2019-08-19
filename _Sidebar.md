@@ -17,3 +17,6 @@
  - [Principle Component Analysis](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Principle-Component-Analysis)
  - [Site Frequency Spectrum](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Site-Frequency-Spectrum)
  - [Thetas Estimation](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Thetas)
+
+## [Formatting Files](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Formatting-Files)
+- [Regions File Format](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Regions-File-Format)
