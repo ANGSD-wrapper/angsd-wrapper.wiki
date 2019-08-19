@@ -118,7 +118,7 @@ PROJECT=Maize
 SCRATCH=${HOME}/scratch
 ```
 
-Finally, we need to specify a regions file for ANGSD-wrapper. While we can run ANGSD-wrapper without a regions file, it becomes very computationally expensive and takes much longer. If you would like to generate a regions file, taking a random sample of all possible regions, this [Gist](https://gist.github.com/ANGSD-wrapper/d115bb25eeff3b2df9f9) will create a valid regions file for you.
+Finally, we need to specify a regions file for ANGSD-wrapper. While we can run ANGSD-wrapper without a regions file, it becomes very computationally expensive and takes much longer. If you would like to generate a regions file from an existing BED file, this [Regions File Format page](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Regions-File-Format) will show you how to convert a BED file to a valid regions file.
 
 We have a regions file in our `Example_Data` directory called `Maize_Regions.txt`, let's tell ANGSD-wrapper where this is on line 32 of `Common_Config`
 
