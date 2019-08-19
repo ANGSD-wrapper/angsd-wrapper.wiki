@@ -1,5 +1,3 @@
-# Generating the regions file
-
 ANGSD-wrapper prefers the regions file to be formatted as `chr_name:start_position-end_position`. Below, we will create a toy BED file as an example and show how we can go from BED file format to ANGSD-wrapper's regions file format.
 
 ### Create toy BED file
