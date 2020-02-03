@@ -185,7 +185,7 @@ ls
 
 The following are the output files we should see in the `SFS` directory:
 
-- `Maize_DerivedSFS`
+- `Maize_DerivedSFS.graph.me`
 - `Maize_SFSOut.arg`
 - `Maize_SFSOut.geno.gz`
 - `Maize_SFSOut.mafs.gz`
@@ -193,7 +193,7 @@ The following are the output files we should see in the `SFS` directory:
 - `Maize_SFSOut.saf.idx`
 - `Maize_SFSOut.saf.pos.gz`
 
-We'll need the `Maize_DerivedSFS` file for our Thetas estimation and graphing later on.
+We'll need the `Maize_DerivedSFS.graphe.me` file for our Thetas estimation and graphing later on.
 
 ## Thetas Estimation
 
@@ -209,10 +209,10 @@ Open up `Thetas_Config` in your favorite text editor. We have three variables we
 COMMON=${HOME}/software/angsd-wrapper/Example_Data/Maize/Configuration_Files/Common_Config
 ```
 
-Next, we need to specify our pest (prior estimation) file. This file comes from our site frequency spectrum; in this case, our file is `Maize_DerivedSFS`. We need to specify this on line 41 of `Thetas_Config`:
+Next, we need to specify our pest (prior estimation) file. This file comes from our site frequency spectrum; in this case, our file is `Maize_DerivedSFS.graph.me`. We need to specify this on line 41 of `Thetas_Config`:
 
 ```shell
-PEST=${HOME}/scratch/Maize/SFS/Maize_DerivedSFS
+PEST=${HOME}/scratch/Maize/SFS/Maize_DerivedSFS.graph.me
 ```
 
 Finally, let's set `OVERRIDE` to be `true` again; we do this on line 56:
@@ -304,19 +304,19 @@ Here, we see some more output files in the `Admixture` directory:
 - `Maize.2.filter`
 - `Maize.2.fopt.gz`
 - `Maize.2.log`
-- `Maize.2.qopt`
+- `Maize.2.qopt.graph.me`
 - `Maize.3.filter`
 - `Maize.3.fopt.gz`
 - `Maize.3.log`
-- `Maize.3.qopt`
+- `Maize.3.qopt.graph.me`
 - `Maize.4.filter`
 - `Maize.4.fopt.gz`
 - `Maize.4.log`
-- `Maize.4.qopt`
+- `Maize.4.qopt.graph.me`
 - `Maize.5.filter`
 - `Maize.5.fopt.gz`
 - `Maize.5.log`
-- `Maize.5.qopt`
+- `Maize.5.qopt.graph.me`
 
 Where each number in the filename correlates with the number of K ancestral populations graphed.
 
@@ -358,9 +358,9 @@ Here are the output files we should see in the `PCA` directory:
 ANGSD-wrapper comes with a visualization package, based off of Rstudio's Shiny platform. To use this, we need to be on a machine that has a graphical user interface (GUI) and a web browser. If you used ANGSD-wrapper on a high performance computing system, please transfer your files to another machine with a GUI so we can utilize the visualization package. You may need to setup ANGSD-wrapper again.
 
 The files we need for graphing are:
- - `Maize_DerivedSFS`
+ - `Maize_DerivedSFS.graph.me`
  - `Maize.pestPG`
- - All `.qopt` files
+ - All `.qopt.graph.me` files
  - `Maize_PCA.covar`
 
 ### Starting Shiny
