@@ -1,17 +1,17 @@
 # Fst Estimations
 
 ---
-> **NOTE:** There are two different methods for estimating *F*<sub>ST</sub> with ANGSD-wrapper <br />
-> The first method uses [ANGSD](http://www.popgen.dk/angsd/index.php/Main_Page). This method does not have a visualization aspect <br />
-> The second method uses [ngsPopGen](https://github.com/mfumagalli/ngsPopGen), and has a visualization aspect with Shiny graphing <br />
-> To use ANGSD *F*<sub>ST</sub>, please use the following command from within the ANGSD-wrapper directory:
-> ```shell
+**NOTE:** There are two different methods for estimating *F*<sub>ST</sub> with ANGSD-wrapper <br />
+The first method uses [ANGSD](http://www.popgen.dk/angsd/index.php/Main_Page). This method does not have a visualization aspect <br />
+The second method uses [ngsPopGen](https://github.com/mfumagalli/ngsPopGen), and has a visualization aspect with Shiny graphing <br />
+To use ANGSD *F*<sub>ST</sub>, please use the following command from within the ANGSD-wrapper directory:
+```shell
 git checkout master
->```
-> To use ngsPopGen Fst, please run the following command from within the ANGSD-wrapper directory
-> ```shell
+```
+To use ngsPopGen Fst, please run the following command from within the ANGSD-wrapper directory
+```shell
 git checkout ngsPopGen_Fst
->```
+```
 
 This method estimates *F*<sub>ST</sub> using [ANGSD](http://www.popgen.dk/angsd/index.php/Main_Page). Please see ANGSD's [tutorial page](http://popgen.dk/angsd/index.php/Fst) for full details. When using [ngsPopGen](https://github.com/mfumagalli/ngsPopGen) for calculating *F*<sub>ST</sub>, please see ngsPopGen's [documentation](https://github.com/mfumagalli/ngsPopGen#ngsfst) for full details.
 
