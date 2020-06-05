@@ -52,4 +52,12 @@ The parameters for this method can be tweaked as necessary, they have been set f
 
 ### Visualization
 
-`PROJECT_PCA.covar` can be visualized with the Shiny graphing interface. A web browser with a graphical user interface is required.
+`PROJECT_PCA.covar` (renamed to `PROJECT_PCA.graph.me` during processing) can be visualized with the Shiny graphing interface. A web browser with a graphical user interface is required. 
+
+### (Optional) Subgroups
+
+If known subgroups exist within the samples, then create a `.clst` clusters file that contains labels for each sample. The file should be formatted as follows, with the `CLUSTER` value determining the color of the data point within the final plot:
+| FID | IID | CLUSTER |
+| --- | --- | ------- |
+| [Sample Name] | 1 | [Group Name] |
+| ... |
