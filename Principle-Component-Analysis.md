@@ -56,8 +56,11 @@ The parameters for this method can be tweaked as necessary, they have been set f
 
 ### (Optional) Subgroups
 
-If known subgroups exist within the samples, then create a `.clst` clusters file that contains labels for each sample. The file should be formatted as follows, with the `CLUSTER` value determining the color of the data point within the final plot:
-| FID | IID | CLUSTER |
-| --- | --- | ------- |
-| [Sample Name] | 1 | [Group Name] |
-| ... |
+To compare clusters of known subgroups in the samples, create a `.clst` clusters file that contains labels for each sample. The `.clst` file should be formatted as follows, with the `CLUSTER` value determining the color of the data point within the final plot. The header line should be included exactly as shown as well.
+```bash
+FID	IID	CLUSTER
+[Sample Name]	1	[Group Name]
+WBDC_348	1	wild
+Morex_jh100	1	elite
+...	...	...
+```
