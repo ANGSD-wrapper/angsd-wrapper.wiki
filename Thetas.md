@@ -1,4 +1,4 @@
-This method estimates Thetas values and other neutrality statistics. Please see [ANGSD](http://popgen.dk/angsd/index.php/Tajima) for full details on this method.
+This method estimates Thetas values and other neutrality statistics. Please see [ANGSD](http://popgen.dk/angsd/index.php/Thetas,Tajima,Neutrality_tests) for full details on this method.
 
 ___
 > ## Note:
@@ -68,10 +68,9 @@ The parameters for this method can be tweaked as necessary, they have been set f
 | `PROJECT_Diversity.arg` | Details of arguments |
 | `PROJECT_Diversity.mafs.gz` | Minor allele frequencies |
 | `PROJECT_Diversity.thetas.gz` | Diversity statistics |
-| `PROJECT_Diversity.thetas.gz.bin` | Binary index of diversity statistics |
-| `PROJECT_Diversity.thetas.gz.idx` | Index of diversity statistics |
-| `PROJECT_Diversity.thetas.gz.pestPG` | Final Thetas estimations |
+| `PROJECT_Diversity.thetas.idx` | Index of diversity statistics |
+| `PROJECT_Diversity.thetas.pestPG` | Final Thetas estimations |
 
 ### Visualization
 
-`PROJECT.thetas.graph.me` can be visualized with the Shiny graphing interface. A web browser with a graphical user interface is required.
+`PROJECT_Thetas.graph.me` can be visualized with the Shiny graphing interface. A web browser with a graphical user interface is required.
