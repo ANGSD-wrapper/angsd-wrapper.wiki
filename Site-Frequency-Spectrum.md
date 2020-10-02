@@ -22,6 +22,7 @@ This method does make use of [`Common_Config`](https://github.com/ANGSD-wrapper/
 | `SAMPLE_LIST` <br /> `GROUP_SAMPLES` on `dev` | A list of samples to be used in calculations |
 | `SAMPLE_INBREEDING` <br /> `GROUP_INBREEDING` on `dev` | A list of inbreeding coefficients, where each line here corresponds to a line in `SAMPLE_LIST` or `GROUP_SAMPLES` on `dev` |
 | `ANC_SEQ` | Path to ancestral sequence |
+| `REF_SEQ` | Path to reference sequence |
 | `PROJECT` | Name given to all outputs in ANGSD-wrapper |
 | `SCRATCH` | Place to store files, the full path is `SCRATCH/PROJECT/SFS` |
 | `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |
@@ -40,7 +41,6 @@ The parameters for this method can be tweaked as necessary, they have been set f
 | [`BAQ`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#baq) | Adjust Q scores around indels |
 | [`MIN_IND`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#min_ind) | Minimum number of individuals needed to use this site |
 | [`GT_LIKELIHOOD`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#gt_likelihood) | Estimates genotype likelihoods |
-| [`DO_GLF`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_glf) | Format of genotype likelihoods file |
 | [`MIN_MAPQ`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#min_mapq) | Minimum base mapping quality |
 | [`N_CORES`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#n_cores) | Number of cores to use, please do not set above the limits of your system |
 | [`DO_MAJORMINOR`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_majorminor) | Estimate major/minor alleles |
@@ -54,7 +54,7 @@ The parameters for this method can be tweaked as necessary, they have been set f
 
 | Naming Scheme | Contents |
 | ------------- | -------- |
-| `PROJECT_DerivedSFS`* | Final site frequency spectrum |
+| `PROJECT_DerivedSFS.graph.me` | Final site frequency spectrum |
 | `PROJECT_SFSOut.arg` |  Details of arguments |
 | `PROJECT_SFSOut.geno.gz` | Genotype calls |
 | `PROJECT_SFSOut.mafs.gz` | Minor allele frequencies |
@@ -64,4 +64,8 @@ The parameters for this method can be tweaked as necessary, they have been set f
 
 ### Visualization
 
-`PROJECT_DerivedSFS` can be visualized with the Shiny graphing interface. A web browser with a graphical user interface is required.
+`PROJECT_DerivedSFS.graph.me` can be visualized with the Shiny graphing interface. A web browser with a graphical user interface is required.
+
+## SFS without ancestral state
+
+Newer versions of ANGSD support estimating the SFS with less developed genomes, by using the reference sequence to approximate the folded SFS, following [this](http://www.popgen.dk/angsd/index.php/SFS_Estimation#Folded_spectra) methodology. To use this within the wrapper, simply leave the `REF_SEQ` variable blank within the config file and assign the `ANC_SEQ` the reference sequence's file path. 
