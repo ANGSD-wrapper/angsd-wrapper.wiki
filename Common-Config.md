@@ -11,7 +11,7 @@ The `Common_Config` file holds variables that are used by multiple methods in AN
 | `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |
 | [`UNIQUE_ONLY`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#unique_only) | Use uniquely mapped reads only |
 | [`MIN_BASEQUAL`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#min_basequal) | Minimum base quality score |
-| `BAQ` | Calculate base alignment quality |
+| [`BAQ`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#BAQ) | Calculate base alignment quality |
 | [`MIN_IND`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#min_ind) | Minimum number of individuals needed to use each site |
 | [`GT_LIKELIHOOD`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#gt_likelihood) | Calculate genotype likelihoods
 | [`MIN_MAPQ`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#min_mapq) | Minimum base mapping quality |
