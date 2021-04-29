@@ -42,3 +42,13 @@ source ~/.bash_profile
 This will download and install ANGSD, ngsAdmix, ngsTools, and ngsF. All of these programs are downloaded to the `dependencies` directory.
 
 If you would like to run through a tutorial with an example dataset, please go to the [Tutorial](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Tutorial) page.
+
+
+### Recent Compilation Issues
+Recently, some newer Unix-based systems (such as Ubuntu 20.04) have obsoleted libraries necessary for compiling ANGSD 0.935 and the contemporary versions of htslib and samtools. This shouldn't be an issue on HPC systems but may cause problems for personal workstations. Based upon a forum post [here](https://askubuntu.com/questions/1261614/ubuntu-20-04-libssl-so-1-0-0-cannot-open-shared-object-file-no-such-file-or-d), a potential solution lies in adding an older OS version's packages to the list of sources for `apt` (a popular package manager in Ubuntu). 
+
+Summarily, the following steps should fix `lib[...].so not found` errors:
+* Edit the package sources using `sudo nano /etc/apt/sources.list` 
+* Add `deb http://security.ubuntu.com/ubuntu xenial-security main` to end of the file
+* `sudo apt update` to update the package manager's known package listings
+* `sudo apt install lib[...]`, such as `sudo apt install libssl1.0.0`
