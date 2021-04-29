@@ -26,29 +26,40 @@ This method does make use of [`Common_Config`](https://github.com/ANGSD-wrapper/
 | `PROJECT` | Name given to all outputs in ANGSD-wrapper |
 | `SCRATCH` | Place to store files, the full path is `SCRATCH/PROJECT/GenotypeLikelihoods` |
 | `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |
+| [`UNIQUE_ONLY`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#unique_only) | Use uniquely mapped reads only |
+| [`MIN_BASEQUAL`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#min_basequal) | Minimum base quality score |
+| [`MIN_IND`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#min_ind) | Minimum number of individuals needed to use this site |
+| [`GT_LIKELIHOOD`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#gt_likelihood) | Estimate genotype likelihoods |
+| [`MIN_MAPQ`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#min_mapq) | Minimum base mapping quality |
+| [`N_CORES`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#n_cores) | Number of cores to use, please do not set above the limits of your system |
+| [`DO_MAJORMINOR`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_majorminor) | Estimate major/minor alleles |
+| [`DO_GENO`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_geno) | Call genotypes and setup the output |
+| [`DO_MAF`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_maf) | Calculate per-site frequencies |
+| [`DO_POST`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_post) | Estimate the posterior genotype probability |
+
+
 
 ## Method-Specific Variables
-This method has *no* method-specifc variables
+The only variable is a flag for the desired output format. `DO_GLF` determines if the output genotype likelihoods are:
+1. binary all log genotype likelihood
+2. beagle genotype likelihood format
+3. beagle binary format
+4. text output of all log genotype likelihoods. 
+In the config file, this would look something like 
+```#       Output genotype likelihood frequency file
+DO_GLF=3  # Sets to beagle binary format
+```
+The primary consideration for ANGSD-Wrapper is that the [Admixture](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Admixture-Analysis) tool requires `DO_GLF=2` to use [NGSAdmix](http://www.popgen.dk/software/index.php/NgsAdmix), hence why it's set as such in the example configuration files. 
 
 ## Method Parameters
 The parameters for this method can be tweaked as necessary, they have been set for optimal generalized function:
 
 | Parameter | Function |
 | --------- | -------- |
-| [`DO_MAJORMINOR`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_majorminor) | Estimate major/minor alleles |
-| [`UNIQUE_ONLY`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#unique_only) | Use uniquely mapped reads only |
-| [`MIN_MAPQ`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#min_mapq) | Minimum base mapping quality |
-| [`MIN_BASEQUAL`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#min_basequal) | Minimum base quality score |
-| [`GT_LIKELIHOOD`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#gt_likelihood) | Estimate genotype likelihoods |
-| [`DO_GENO`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_geno) | Call genotypes and setup the output |
-| [`DO_POST`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_post) | Estimate the posterior genotype probability |
 | [`POST_CUTOFF`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#post_cutoff) | Floor limit for the posterior probability |
-| [`DO_MAF`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_maf) | Calculate per-site frequencies |
 | [`SNP_PVAL`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#snp_pval) | P-value cutoff for calling SNPs |
-| [`MIN_IND`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#min_ind) | Minimum number of individuals needed to use this site |
-| [`N_CORES`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#n_cores) | Number of cores to use, please do not set above the limits of your system |
 
 ## Output files
 | Naming Scheme | Contents |
 | ------------- | -------- |
-| `PROJECT_SFSOut.beagle.gz` | Genotype likelihoods |
+| `PROJECT_SFSOut.[format based on `DO_GLF` flag].gz` | Genotype likelihoods |
