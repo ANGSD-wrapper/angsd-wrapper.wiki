@@ -62,4 +62,4 @@ The parameters for this method can be tweaked as necessary, they have been set f
 ## Output files
 | Naming Scheme | Contents |
 | ------------- | -------- |
-| `PROJECT_SFSOut.[format based on `DO_GLF` flag].gz` | Genotype likelihoods |
+| `PROJECT_SFSOut.[format based on DO_GLF flag].gz` | Genotype likelihoods |
