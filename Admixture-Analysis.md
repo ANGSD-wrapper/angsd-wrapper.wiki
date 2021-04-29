@@ -2,9 +2,9 @@ This method performs an admixture analysis using [ngsAdmix](http://www.popgen.dk
 
 ___
 > ## Note:
-> This method requires output from [site frequency spectrum](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Site-Frequency-Spectrum) to run
+> This method requires output from the [Genotypes](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Genotype-Likelihoods) function to run
 
-> Please calculate a site frequency spectrum before performing admixture analysis
+> Please calculate genotype likelihoods in `beagle` format before performing admixture analysis
 
 ___
 
@@ -35,7 +35,7 @@ This variable is specific to this method:
 
 | Variable | Function |
 | -------- | -------- |
-| `LIKELIHOOD` | The likelihood file calculated from the [site frequency spectrum](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Site-Frequency-Spectrum), this should be the `<PROJECT>_SFSOut.beagle.gz` file |
+| `LIKELIHOOD` | The likelihood file calculated from the [site frequency spectrum](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Site-Frequency-Spectrum), this should be the `<PROJECT>_SFSOut.beagle.gz` file. Note that the  |
 
 ## Method Parameters
 The parameters for this method can be tweaked as necessary, they have been set for optimal generalized function:
