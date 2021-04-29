@@ -1,10 +1,10 @@
-This method performs an admixture analysis using [ngsAdmix](http://www.popgen.dk/software/index.php/NgsAdmix), please see their tutorial page for full details on this method.
+This method performs an admixture analysis using [ngsAdmix](http://www.popgen.dk/software/index.php/NgsAdmix), please see their tutorial page for full details on this method. This includes additional flags for filtering, stopping criteria, etc. 
 
 ___
 > ## Note:
 > This method requires output from the [Genotypes](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Genotype-Likelihoods) function to run
 
-> Please calculate genotype likelihoods in `beagle` format before performing admixture analysis
+> Please calculate genotype likelihoods in `beagle` format (by setting `DO_GLF=2` in the Genotypes configuration file) before performing admixture analysis
 
 ___
 
@@ -29,6 +29,7 @@ This method does make use of [`Common_Config`](https://github.com/ANGSD-wrapper/
 | -------- | -------- |
 | `PROJECT` | Name given to all outputs in ANGSD-wrapper |
 | `SCRATCH` | Place to store files, the full path is `SCRATCH/PROJECT/Admixture` |
+| [`N_CORES`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#n_cores) | Number of cores to use, please do not set above the limits of your system |
 
 ## Method-Specific Variable
 This variable is specific to this method:
@@ -43,7 +44,6 @@ The parameters for this method can be tweaked as necessary, they have been set f
 | Parameter | Function |
 | --------- | -------- |
 | [`K`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#k) | Maximum number of ancestral populations to be inferred |
-| [`N_CORES`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#n_cores) | Number of cores to use, please do not set above the limits of your system |
 | [`MIN_MAF`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#min_maf) | Minimum minor allele frequency filter |
 
 ## Output files
@@ -61,3 +61,7 @@ Where *`k`* is the number of populations being tested.
 ### Visualization
 
 `PROJECT.k.qopt` files can be visualized with the Shiny graphing interface. A web browser with a graphical user interface is required.
+
+### Advanced Arguments
+As mentioned at the top of the page, [NGSAdmix](http://www.popgen.dk/software/index.php/NgsAdmix) has additional options for running the analysis, notably filtering criteria such as `minLrt` for minimum likelihood ratio values and `minInd` for removing sites having with a limited number of individuals with data. These can be easily added within the provided `ADVANCED_ARGS=''` line, using traditional command-line format. For example:
+`ADVANCED_ARGS='-seed 100 -P 10 -tol 0.00005 -minLrt 0.1'`
