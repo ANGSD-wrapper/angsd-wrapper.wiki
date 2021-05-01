@@ -23,6 +23,12 @@ This method does make use of [`Common_Config`](https://github.com/ANGSD-wrapper/
 | `PROJECT` | Name given to all outputs in ANGSD-wrapper |
 | `SCRATCH` | Place to store files, the full path is `SCRATCH/PROJECT/PCA` |
 | `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |
+| [`GT_LIKELIHOOD`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#gt_likelihood) | Estimates genotype likelihoods |
+| [`N_CORES`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#n_cores) | Number of cores to use, please do not set above the limits of your system |
+| [`DO_MAJORMINOR`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_majorminor) | Estimate major/minor alleles |
+| [`DO_GENO`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_geno) | Call genotypes and setup the output |
+| [`DO_MAF`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_maf) | Calculate per-site frequencies |
+| [`DO_POST`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_post) | Calculate the posterior probability using per-site frequencies |
 
 ## Method-Specific Variables
 This method has *no* method-specifc variables
@@ -32,14 +38,8 @@ The parameters for this method can be tweaked as necessary, they have been set f
 
 | Parameter | Function |
 | --------- | -------- |
-| [`DO_MAF`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_maf) | Calculate per-site frequencies |
-| [`DO_MAJORMINOR`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_majorminor) | Estimate major/minor alleles |
-| [`DO_GENO`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_geno) | Call genotypes and setup the output |
-| [`DO_POST`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_post) | Calculate the posterior probability using per-site frequencies |
-| [`N_CORES`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#n_cores) | Number of cores to use, please do not set above the limits of your system |
 | [`CALL`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#call) | Call genotype from maximum probability |
-| [`GT_LIKELIHOOD`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#gt_likelihood) | Estimates genotype likelihoods |
-| [`N_SITES`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#n_sites) | Set the maximum number of sites to use |
+| [`N_SITES`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#n_sites) | Set the maximum number of sites to use. If left undefined, wrapper uses all valid sites. |
 
 ## Output files
 
@@ -49,6 +49,8 @@ The parameters for this method can be tweaked as necessary, they have been set f
 | `PROJECT_PCA.covar` | Results of the principle component analysis |
 | `PROJECT_PCA.geno` | Genotype calls |
 | `PROJECT_PCA.mafs.gz` | Per-site frequencies |
+| `PROJECT_PCA.backup.graph.me.[timestamp]` | ngsPopGen doesn't voluntarily overwrite existing data files, so ANGSD-Wrapper moves existing `*.graph.me` files to a unique backup within the same directory in order to prevent repeated executions. |
+
 
 ### Visualization
 
