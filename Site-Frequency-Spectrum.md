@@ -26,16 +26,6 @@ This method does make use of [`Common_Config`](https://github.com/ANGSD-wrapper/
 | `PROJECT` | Name given to all outputs in ANGSD-wrapper |
 | `SCRATCH` | Place to store files, the full path is `SCRATCH/PROJECT/SFS` |
 | `REGIONS` | Limit the scope of ANGSD-wrapper to certain regions |
-
-## Method-Specific Variables
-This method has *no* method-specifc variables
-
-## Method Parameters
-The parameters for this method can be tweaked as necessary, they have been set for optimal generalized function:
-
-| Parameter | Function |
-| --------- | -------- |
-| [`DO_SAF`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_saf) | Creates a site frequency spectrum |
 | [`UNIQUE_ONLY`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#unique_only) | Use uniquely mapped reads only |
 | [`MIN_BASEQUAL`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#min_basequal) | Minimum base quality score |
 | [`BAQ`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#baq) | Adjust Q scores around indels |
@@ -47,6 +37,17 @@ The parameters for this method can be tweaked as necessary, they have been set f
 | [`DO_GENO`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_geno) | Peform genotype calling |
 | [`DO_MAF`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_maf) | Calculate per-site frequencies |
 | [`DO_POST`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_post) | Calculate the posterior probability using per-site frequencies |
+
+
+## Method-Specific Variables
+This method has *no* method-specifc variables
+
+## Method Parameters
+The parameters for this method can be tweaked as necessary, they have been set for optimal generalized function:
+
+| Parameter | Function |
+| --------- | -------- |
+| [`DO_SAF`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#do_saf) | Creates a site frequency spectrum |
 | [`OVERRIDE`](https://github.com/ANGSD-wrapper/angsd-wrapper/wiki/Parameters#override) | If `true`, will recalculate files that already exist |
 
 
@@ -68,4 +69,4 @@ The parameters for this method can be tweaked as necessary, they have been set f
 
 ## SFS without ancestral state
 
-Newer versions of ANGSD support estimating the SFS with less developed genomes, by using the reference sequence to approximate the folded SFS, following [this](http://www.popgen.dk/angsd/index.php/SFS_Estimation#Folded_spectra) methodology. To use this within the wrapper, simply leave the `REF_SEQ` variable blank within the config file and assign the `ANC_SEQ` the reference sequence's file path. 
+Newer versions of ANGSD support estimating the SFS with less developed genomes, by using the reference sequence to approximate the folded SFS, following [this](http://www.popgen.dk/angsd/index.php/SFS_Estimation#Folded_spectra) methodology. To use this within the wrapper, simply leave the `ANC_SEQ` variable blank within the config file and assign the other variables as usual. 
